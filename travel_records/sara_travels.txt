@@ -1,0 +1,21 @@
+TRAVEL RECORDS FOR: sara
+Created on: Mon Dec 21 20:12:13 2026
+Current Location: Islamabad
+============================================================
+
+[NEW TRIP STARTED - Mon Dec 21 20:13:26 2026]
+Tourist: sara
+Start Date: Mon Dec 21 20:12:29 2026
+Current Total Cost: Rs. 39700
+Current Total Travel Time: 9.2 hours
+Current Total Stay Days: -861934029
+Trip Segments:
+  Islamabad -> Hunza (Car)
+============================================================
+
+[FLIGHT BOOKING - Mon Dec 21 20:14:21 2026]
+From: Lahore To: Multan
+Flight: PK0041 | Class: Business
+Flight Distance: 310 km | Flight Cost: Rs. 24800
+Departure: Mon Dec 21 20:14:17 2026 + 30 minutes | Arrival: Mon Dec 21 20:14:17 2026 + 30 minutes + 0 hours
+------------------------------------------------------------

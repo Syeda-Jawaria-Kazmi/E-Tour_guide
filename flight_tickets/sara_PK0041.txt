@@ -1,0 +1,15 @@
+============================================================
+                      FLIGHT TICKET
+============================================================
+Flight Number: PK0041
+Passenger: sara
+Passport: 1940586847382
+Age: 20 | Gender: female
+Route: Lahore -> Multan
+Class: Business
+Distance: 310 km
+Cost: Rs. 24800
+Departure: Mon Dec 21 20:14:17 2026 + 30 minutes
+Arrival: Mon Dec 21 20:14:17 2026 + 30 minutes + 0 hours
+Booking Time: Mon Dec 21 20:14:17 2026
+============================================================
